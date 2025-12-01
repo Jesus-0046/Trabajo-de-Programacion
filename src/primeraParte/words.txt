@@ -1,0 +1,6 @@
+casas
+perro
+gatos
+arbol
+barco
+fuego

@@ -1,0 +1,5 @@
+casa
+perro
+gatos
+arbol
+luzes

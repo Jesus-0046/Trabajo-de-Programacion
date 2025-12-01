@@ -1,0 +1,49 @@
+Palabra secreta: ARBOL
+Intentos:
+LADRO
+ROMAN
+PERRO
+PELOS
+ALTOS
+ALGOS
+
+Palabra secreta: ARBOL
+Intentos:
+ARBOL
+
+Palabra secreta: ARBOL
+Intentos:
+ALTOS
+ARBOL
+
+Palabra secreta: ARBOL
+Intentos:
+ARBOL
+
+Palabra secreta: PERRO
+Intentos:
+CASAS
+COLAS
+BARCO
+FUEGO
+PERRO
+
+Palabra secreta: ARBOL
+Intentos:
+CASAS
+ARBOL
+
+Palabra secreta: ARBOL
+Intentos:
+FUEGO
+PERRO
+BARCO
+ARBOL
+
+Palabra secreta: ARBOL
+Intentos:
+GATOS
+PERRO
+BARCO
+ARBOL
+
